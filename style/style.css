@@ -1,0 +1,45 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body {
+background-color: lightpink;
+}
+.welcome {
+    display: flex;
+    Background-color: white;
+    width: 250px;
+margin-top: 10%;
+Margin-left: 20%;
+border: 20px solid blak;
+padding: 20px;
+} 
+input {
+    background-color: rgb(83, 88, 83);
+    padding: 15px;
+    box-shadow: 0 0 30px black;
+
+
+}
+::placeholder {
+    color: white
+}
+button {
+    background-color: rgb(221, 8, 43);
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 25px;
+    padding-right: 35px;
+    border-radius: 35px;
+    box-shadow: 0 0 40px black;
+}
+a {
+    text-decoration: none;
+}
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+.welcome {
+    box-shadow: 0 0 40px green
+}
